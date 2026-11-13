@@ -2260,3 +2260,69 @@ img {
     z-index: 20;
   }
 }
+
+/* UN DIGITAL HUB - LARGER INVOICE TYPOGRAPHY */
+
+#invoicePaper {
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+#invoicePaper .invoice-brand {
+  font-size: 24px;
+}
+
+#invoicePaper .invoice-title {
+  font-size: 30px;
+}
+
+#invoicePaper .invoice-company-details,
+#invoicePaper .invoice-udyam {
+  font-size: 12px;
+}
+
+#invoicePaper .invoice-number-details {
+  font-size: 12px;
+}
+
+#invoicePaper .invoice-meta {
+  font-size: 13px;
+}
+
+#invoicePaper .invoice-meta h3 {
+  font-size: 16px;
+}
+
+#invoicePaper .invoice-items-table th {
+  font-size: 12px;
+}
+
+#invoicePaper .invoice-items-table td {
+  font-size: 13px;
+}
+
+#invoicePaper .invoice-total {
+  font-size: 13px;
+}
+
+#invoicePaper .invoice-total .grand {
+  font-size: 19px;
+}
+
+#invoicePaper .invoice-words {
+  font-size: 13px;
+}
+
+#invoicePaper .invoice-payment-area {
+  font-size: 12px;
+}
+
+#invoicePaper .invoice-authorisation {
+  font-size: 12px;
+}
+
+@media print {
+  #invoicePaper {
+    font-size: 13px !important;
+  }
+}
