@@ -1423,10 +1423,9 @@ function showInvoice(id) {
   );
 }
 
-function printInvoice(id) {
-  showInvoice(id);
-  setTimeout(() => window.print(), 300);
-}
+<button class="btn primary" data-action="print-invoice:${id}">
+  Print / Save PDF
+</button>
 
 function whatsappInvoice(id) {
   const i = invoiceById(id);
