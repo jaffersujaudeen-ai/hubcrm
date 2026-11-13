@@ -1422,11 +1422,6 @@ function showInvoice(id) {
      <button class="btn" data-action="whatsapp-invoice:${id}">WhatsApp</button>`
   );
 }
-
-<button class="btn primary" data-action="print-invoice:${id}">
-  Print / Save PDF
-</button>
-
 function whatsappInvoice(id) {
   const i = invoiceById(id);
   if (!i) return;
