@@ -1344,6 +1344,16 @@ function showInvoice(id) {
     "Invoice preview",
     i.number,
     `
+    <div class="invoice-preview-actions">
+  <button class="btn" data-action="close-modal">Close</button>
+  <button class="btn primary" data-action="print-invoice:${id}">
+    Print / Save PDF
+  </button>
+  <button class="btn" data-action="whatsapp-invoice:${id}">
+    WhatsApp
+  </button>
+</div>
+
       <div class="invoice-paper" id="invoicePaper">
         <div class="invoice-top">
           <div class="invoice-company">
@@ -1417,9 +1427,7 @@ function showInvoice(id) {
         <div class="invoice-thankyou">Thank you for your business.</div>
       </div>
     `,
-    `<button class="btn" data-action="close-modal">Close</button>
-     <button class="btn primary" data-action="print-invoice:${id}">Print / Save PDF</button>
-     <button class="btn" data-action="whatsapp-invoice:${id}">WhatsApp</button>`
+    
   );
 }
 function whatsappInvoice(id) {
