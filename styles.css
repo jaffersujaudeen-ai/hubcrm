@@ -2422,3 +2422,187 @@ img {
     margin: 10mm;
   }
 }
+
+
+/* =====================================
+   UN DIGITAL HUB - A4 INVOICE PRINT
+   ===================================== */
+
+@page {
+  size: A4 portrait;
+  margin: 5mm;
+}
+
+@media print {
+
+  html,
+  body {
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #ffffff !important;
+  }
+
+  /* Hide everything outside the invoice */
+  body * {
+    visibility: hidden !important;
+  }
+
+  #invoicePaper,
+  #invoicePaper * {
+    visibility: visible !important;
+  }
+
+  /* Hide modal and invoice action buttons */
+  .modal-header,
+  .modal-footer,
+  .modal-head,
+  .modal-foot,
+  .modal-close,
+  .invoice-preview-actions,
+  .invoice-preview-actions * {
+    display: none !important;
+  }
+
+  /* Remove modal layout restrictions */
+  .modal-overlay,
+  .modal,
+  .modal-body {
+    position: static !important;
+    display: block !important;
+    width: 100% !important;
+    max-width: none !important;
+    max-height: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: visible !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    background: #ffffff !important;
+  }
+
+  /* Print invoice only */
+  #invoicePaper {
+    display: block !important;
+    position: static !important;
+    width: 100% !important;
+    max-width: none !important;
+    height: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    background: #ffffff !important;
+
+    font-size: 9px !important;
+    line-height: 1.25 !important;
+
+    zoom: 0.78;
+  }
+
+  #invoicePaper .invoice-top {
+    padding-bottom: 10px !important;
+    gap: 10px !important;
+  }
+
+  #invoicePaper .invoice-logo {
+    width: 55px !important;
+    height: 55px !important;
+  }
+
+  #invoicePaper .invoice-brand {
+    font-size: 17px !important;
+  }
+
+  #invoicePaper .invoice-title {
+    font-size: 22px !important;
+  }
+
+  #invoicePaper .invoice-meta {
+    padding: 10px 0 !important;
+    gap: 10px !important;
+  }
+
+  #invoicePaper .invoice-meta h3 {
+    font-size: 10px !important;
+    margin: 3px 0 !important;
+  }
+
+  #invoicePaper .invoice-meta div {
+    font-size: 8px !important;
+  }
+
+  #invoicePaper table {
+    width: 100% !important;
+    min-width: 0 !important;
+    border-collapse: collapse !important;
+  }
+
+  #invoicePaper th,
+  #invoicePaper td {
+    padding: 5px 6px !important;
+    font-size: 8px !important;
+  }
+
+  #invoicePaper .invoice-total {
+    margin-top: 8px !important;
+  }
+
+  #invoicePaper .invoice-total > div {
+    padding: 3px 0 !important;
+    font-size: 8px !important;
+  }
+
+  #invoicePaper .invoice-total .grand {
+    font-size: 12px !important;
+    padding: 6px 0 !important;
+  }
+
+  #invoicePaper .invoice-words {
+    margin-top: 8px !important;
+    padding: 7px !important;
+    font-size: 8px !important;
+  }
+
+  #invoicePaper .invoice-payment-area {
+    margin-top: 8px !important;
+    padding: 7px !important;
+    gap: 8px !important;
+    font-size: 8px !important;
+  }
+
+  #invoicePaper .invoice-qr {
+    width: 75px !important;
+    height: 75px !important;
+  }
+
+  #invoicePaper .invoice-authorisation {
+    margin-top: 10px !important;
+    padding-top: 8px !important;
+    gap: 10px !important;
+    font-size: 8px !important;
+  }
+
+  #invoicePaper .signature-space {
+    height: 25px !important;
+  }
+
+  #invoicePaper .invoice-thankyou {
+    margin-top: 8px !important;
+    font-size: 8px !important;
+  }
+
+  #invoicePaper tr,
+  #invoicePaper .invoice-total,
+  #invoicePaper .invoice-payment-area,
+  #invoicePaper .invoice-authorisation {
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+  }
+
+  #invoicePaper img {
+    print-color-adjust: exact !important;
+    -webkit-print-color-adjust: exact !important;
+  }
+}
+
