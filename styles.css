@@ -2359,3 +2359,50 @@ img {
     -webkit-print-color-adjust: exact !important;
   }
 }
+
+
+/* =========================================
+   UN DIGITAL HUB - INVOICE SPACING UPDATE
+   ========================================= */
+
+/* More space between item table and totals */
+#invoicePaper .invoice-total {
+  margin-top: 32px !important;
+}
+
+/* More space between QR payment and signature */
+#invoicePaper .invoice-authorisation {
+  margin-top: 38px !important;
+  padding-top: 18px !important;
+}
+
+/* More writing space for signature */
+#invoicePaper .signature-space {
+  height: 65px !important;
+  margin-top: 8px !important;
+}
+
+/* Keep signature area clear */
+#invoicePaper .invoice-signature {
+  min-height: 100px !important;
+}
+
+/* Apply spacing when printing */
+@media print {
+  #invoicePaper .invoice-total {
+    margin-top: 32px !important;
+  }
+
+  #invoicePaper .invoice-authorisation {
+    margin-top: 38px !important;
+    padding-top: 18px !important;
+  }
+
+  #invoicePaper .signature-space {
+    height: 65px !important;
+  }
+
+  #invoicePaper .invoice-signature {
+    min-height: 100px !important;
+  }
+}
