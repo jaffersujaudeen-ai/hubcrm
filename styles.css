@@ -2328,3 +2328,97 @@ img {
     font-size: 13px !important;
   }
 }
+
+
+/* =========================================
+   UN DIGITAL HUB - INVOICE PRINT FIX
+   ========================================= */
+
+/* Invoice action buttons on screen */
+.invoice-preview-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+/* Hide action buttons when printing or saving PDF */
+@media print {
+
+  .invoice-preview-actions,
+  .invoice-preview-actions *,
+  .modal-header,
+  .modal-footer,
+  .modal-head,
+  .modal-foot,
+  .modal-close {
+    display: none !important;
+    visibility: hidden !important;
+  }
+
+  /* Print only the invoice */
+  body * {
+    visibility: hidden !important;
+  }
+
+  #modalRoot,
+  #modalRoot * {
+    visibility: visible !important;
+  }
+
+  .invoice-preview-actions,
+  .invoice-preview-actions * {
+    display: none !important;
+    visibility: hidden !important;
+  }
+
+  .invoice-paper {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: none !important;
+    box-shadow: none !important;
+    background: #ffffff !important;
+  }
+
+  .modal-overlay,
+  .modal {
+    position: static !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    max-height: none !important;
+    overflow: visible !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    border: none !important;
+    box-shadow: none !important;
+    background: #ffffff !important;
+  }
+
+  .modal-body {
+    padding: 0 !important;
+    overflow: visible !important;
+  }
+
+  .invoice-paper table {
+    width: 100% !important;
+  }
+
+  .invoice-paper tr,
+  .invoice-total {
+    break-inside: avoid !important;
+  }
+
+  img {
+    print-color-adjust: exact !important;
+    -webkit-print-color-adjust: exact !important;
+  }
+
+  @page {
+    size: A4 portrait;
+    margin: 10mm;
+  }
+}
