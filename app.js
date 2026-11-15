@@ -1384,7 +1384,6 @@ function showInvoice(id) {
             <p>${esc(c?.company || "")}</p><p>${esc(c?.phone || "")}</p>
             <p>${esc(c?.email || "")}</p><p>${esc(c?.address || "")}</p>
           </div>
-          <div><small>REFERENCE</small><h3>${esc(i.reference || "—")}</h3><p>${esc(i.status)}</p></div>
         </div>
 
         <div class="table-container">
@@ -1430,6 +1429,16 @@ function showInvoice(id) {
     `,
     
   );
+}
+function printInvoice(id) {
+  const invoice = db.invoices.find(x => x.id === id);
+
+  if (!invoice) {
+    toast("Invoice not found.", "error");
+    return;
+  }
+
+  window.print();
 }
 function whatsappInvoice(id) {
   const i = invoiceById(id);
