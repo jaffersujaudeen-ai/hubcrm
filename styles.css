@@ -2606,3 +2606,58 @@ img {
   }
 }
 
+
+/* UN DIGITAL HUB - BOLDER INVOICE TEXT */
+
+#invoicePaper {
+  color: #17251e !important;
+  font-weight: 500;
+}
+
+#invoicePaper .invoice-brand {
+  font-weight: 900 !important;
+}
+
+#invoicePaper .invoice-title {
+  font-weight: 900 !important;
+}
+
+#invoicePaper .invoice-company-details,
+#invoicePaper .invoice-udyam,
+#invoicePaper .invoice-number-details {
+  font-weight: 600 !important;
+}
+
+#invoicePaper .invoice-meta h3,
+#invoicePaper .invoice-meta strong,
+#invoicePaper strong {
+  font-weight: 800 !important;
+  color: #14251d !important;
+}
+
+#invoicePaper .invoice-items-table th {
+  font-size: 11px !important;
+  font-weight: 900 !important;
+  color: #17251e !important;
+}
+
+#invoicePaper .invoice-items-table td {
+  font-size: 11px !important;
+  font-weight: 600 !important;
+  color: #26372e !important;
+}
+
+#invoicePaper .invoice-total {
+  font-weight: 650 !important;
+}
+
+#invoicePaper .invoice-total .grand {
+  font-size: 17px !important;
+  font-weight: 900 !important;
+}
+
+#invoicePaper .invoice-words,
+#invoicePaper .invoice-payment-area,
+#invoicePaper .invoice-authorisation {
+  font-weight: 600 !important;
+}
