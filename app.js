@@ -83,10 +83,10 @@ function defaultDB() {
       udyamNumber: "UDYAM-TN-23-0077465",
       authorisedBy: "M. Jaffer Sujaudeen",
       ownerName: "Jaffer Sujaudeen M",
-      accountName: "",
-      bankName: "",
-      accountNumber: "",
-      ifsc: "",
+      accountName: "Jaffer Sujaudeen M",
+      bankName: "State Bank of India",
+      accountNumber: "43331641814",
+      ifsc: "SBIN0005379",
       invoiceNote: "Thank you for choosing UN Digital Hub."
     },
 
@@ -1557,7 +1557,7 @@ function expenseForm(id = "") {
           <div class="form-group">
             <label>Category</label>
             <select name="category">
-              ${["General","Software","Internet","Marketing","Travel","Office","Salary","Equipment","Other"].map(x =>
+              ${["Domain","General","Software","Internet","Marketing","Travel","Office","Salary","Equipment","Other"].map(x =>
                 `<option ${e.category === x ? "selected" : ""}>${x}</option>`
               ).join("")}
             </select>
