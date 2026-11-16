@@ -2429,3 +2429,168 @@ img {
     min-height: 100px !important;
   }
 }
+
+
+/* ==========================================
+   UN DIGITAL HUB - PREMIUM PRINT INVOICE
+   BIGGER TEXT, QR CODE AND SIGNATURE
+   ========================================== */
+
+@media print {
+
+  /* Increase overall invoice size */
+  #invoicePaper {
+    zoom: 0.90 !important;
+    font-size: 12px !important;
+    line-height: 1.5 !important;
+    font-weight: 600 !important;
+  }
+
+  /* Company name */
+  #invoicePaper .invoice-brand {
+    font-size: 25px !important;
+    font-weight: 900 !important;
+  }
+
+  /* INVOICE heading */
+  #invoicePaper .invoice-title {
+    font-size: 30px !important;
+    font-weight: 900 !important;
+  }
+
+  /* Company details */
+  #invoicePaper .invoice-company-details,
+  #invoicePaper .invoice-udyam,
+  #invoicePaper .invoice-number-details {
+    font-size: 12px !important;
+    font-weight: 700 !important;
+    line-height: 1.6 !important;
+  }
+
+  /* BILL TO section */
+  #invoicePaper .invoice-meta {
+    margin-top: 12px !important;
+    margin-bottom: 15px !important;
+  }
+
+  #invoicePaper .invoice-meta h3,
+  #invoicePaper .invoice-meta strong {
+    font-size: 14px !important;
+    font-weight: 900 !important;
+  }
+
+  #invoicePaper .invoice-meta div {
+    font-size: 12px !important;
+    font-weight: 650 !important;
+    line-height: 1.6 !important;
+  }
+
+  /* Item table headings */
+  #invoicePaper .invoice-items-table th,
+  #invoicePaper table th {
+    font-size: 13px !important;
+    font-weight: 900 !important;
+    padding: 9px 7px !important;
+  }
+
+  /* Item descriptions and prices */
+  #invoicePaper .invoice-items-table td,
+  #invoicePaper table td {
+    font-size: 13px !important;
+    font-weight: 700 !important;
+    padding: 9px 7px !important;
+    line-height: 1.5 !important;
+  }
+
+  /* Subtotal, discounts and tax */
+  #invoicePaper .invoice-total,
+  #invoicePaper .invoice-total > div {
+    font-size: 12px !important;
+    font-weight: 750 !important;
+    padding-top: 6px !important;
+    padding-bottom: 6px !important;
+  }
+
+  /* Grand total */
+  #invoicePaper .invoice-total .grand {
+    font-size: 19px !important;
+    font-weight: 900 !important;
+  }
+
+  /* Amount in words */
+  #invoicePaper .invoice-words {
+    font-size: 12px !important;
+    font-weight: 750 !important;
+    padding: 12px !important;
+    margin-top: 15px !important;
+  }
+
+  /* UPI payment information */
+  #invoicePaper .invoice-payment-area {
+    font-size: 12px !important;
+    font-weight: 700 !important;
+    line-height: 1.6 !important;
+    padding: 14px !important;
+    margin-top: 15px !important;
+    gap: 18px !important;
+  }
+
+  /* Larger QR code */
+  #invoicePaper .invoice-qr {
+    width: 115px !important;
+    height: 115px !important;
+    min-width: 115px !important;
+    object-fit: contain !important;
+  }
+
+  #invoicePaper .invoice-payment-area img {
+    width: 115px !important;
+    height: 115px !important;
+    object-fit: contain !important;
+  }
+
+  /* Owner signature section */
+  #invoicePaper .invoice-authorisation {
+    margin-top: 45px !important;
+    padding-top: 15px !important;
+    font-size: 12px !important;
+    font-weight: 700 !important;
+    line-height: 1.7 !important;
+  }
+
+  /* More signature writing space */
+  #invoicePaper .signature-space {
+    height: 85px !important;
+    min-height: 85px !important;
+  }
+
+  #invoicePaper .invoice-authorisation strong {
+    font-size: 14px !important;
+    font-weight: 900 !important;
+  }
+
+  #invoicePaper .invoice-authorisation img {
+    max-width: 150px !important;
+    max-height: 75px !important;
+    object-fit: contain !important;
+  }
+
+  /* Thank-you text */
+  #invoicePaper .invoice-thankyou {
+    font-size: 12px !important;
+    font-weight: 700 !important;
+    margin-top: 15px !important;
+  }
+
+  /* Hide buttons in printed invoice */
+  .invoice-preview-actions,
+  .invoice-preview-actions *,
+  .modal-header,
+  .modal-footer,
+  .modal-head,
+  .modal-foot,
+  .modal-close {
+    display: none !important;
+  }
+
+}
