@@ -1246,7 +1246,7 @@ function invoiceForm(id = "") {
           </div>
 
           <div class="form-group full">
-            <label>Invoice notes</label>
+            <label>Product Link & Details</label>
             <textarea name="notes">${esc(i.notes || "")}</textarea>
           </div>
 
