@@ -1,0 +1,9 @@
+import { LayoutDashboard, Users, ContactRound, BriefcaseBusiness, FileText, Receipt, Wallet, ChartNoAxesCombined, ListTodo, FolderOpen, Settings, ChevronLeft, Hexagon, PanelLeftClose } from 'lucide-react'
+const groups=[
+ {label:'WORKSPACE',items:[['Dashboard',LayoutDashboard],['Leads & Enquiries',ContactRound],['Clients',Users],['Projects',BriefcaseBusiness],['Tasks & Follow-ups',ListTodo]]},
+ {label:'FINANCE',items:[['Quotations',FileText],['Invoices',Receipt],['Payments',Wallet],['Expenses',ChartNoAxesCombined]]},
+ {label:'MANAGEMENT',items:[['Documents',FolderOpen],['Reports',ChartNoAxesCombined],['Settings',Settings]]}
+]
+export default function Sidebar({active,setActive,collapsed,setCollapsed}) {
+ return <aside className={`sidebar ${collapsed?'collapsed':''}`}><div className="brand"><div className="brand-mark"><Hexagon size={22}/><i/></div>{!collapsed&&<div className="brand-copy"><b>UN DIGITAL HUB</b><span>BUSINESS OS</span></div>}<button className="collapse-btn" onClick={()=>setCollapsed(!collapsed)}><PanelLeftClose size={17}/></button></div><div className="workspace-chip"><span className="online-dot"/>{!collapsed&&<><span>Owner workspace</span><ChevronLeft size={14}/></>}</div><nav>{groups.map(g=><div className="nav-group" key={g.label}><small>{!collapsed&&g.label}</small>{g.items.map(([name,Icon])=><button key={name} title={collapsed?name:''} className={`nav-item ${active===name?'active':''}`} onClick={()=>setActive(name)}><Icon size={18}/>{!collapsed&&<span>{name}</span>}{!collapsed&&active===name&&<i/>}</button>)}</div>)}</nav><div className="sidebar-bottom"><div className="profile-avatar">JS</div>{!collapsed&&<div className="profile-copy"><b>Jaffer Sujaudeen</b><span>Owner / Administrator</span></div>}</div></aside>
+}

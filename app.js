@@ -1366,7 +1366,7 @@ function showInvoice(id) {
                 ${esc(db.profile.address || "")}<br>
                 ${esc(db.profile.phone || "")}${db.profile.email ? `<br>${esc(db.profile.email)}` : ""}
               </div>
-              <div class="invoice-udyam">UDYAM Registration No.: ${esc(db.profile.udyamNumber || "UDYAM-TN-23-0077465")}</div>
+              <div class="invoice-udyam">UDYAM : ${esc(db.profile.udyamNumber || "TN-23-0077465")}</div>
             </div>
           </div>
           <div>
@@ -1411,6 +1411,7 @@ function showInvoice(id) {
           <div>
             <strong>UPI Payment</strong>
             <p>UPI ID: ${esc(db.profile.upiId || "jaffersujaudeen-3@okhdfcbank")}</p>
+            <small>Mobile Number : 9487838963</small>
             <p>Scan to pay the balance amount of <strong>${money(balance)}</strong>.</p>
             <small>Open your UPI app, scan the code and confirm payment.</small>
           </div>
@@ -1421,7 +1422,7 @@ function showInvoice(id) {
   <div class="signature-space"></div>
   <small>Signature</small>
   <strong>${esc(db.profile.ownerName || "Jaffer Sujaudeen M")}</strong>
-  <span>Founder, UN Digital Hub</span>
+  <span> UN Digital Hub</span>
 </div>
         </div>
         <div class="invoice-thankyou">Thank you for your business.</div>

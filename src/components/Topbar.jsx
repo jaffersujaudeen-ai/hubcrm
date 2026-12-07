@@ -1,0 +1,4 @@
+import { Search, Bell, Plus, Command } from 'lucide-react'
+export default function Topbar({onSearch,onAdd}) {
+ return <header className="topbar"><div className="breadcrumb"><span>UN HUB</span><b>/</b><strong>Workspace</strong></div><div className="top-actions"><label className="search-box"><Search size={16}/><input placeholder="Search anything..." onChange={e=>onSearch(e.target.value)}/><kbd><Command size={11}/> K</kbd></label><button className="icon-btn notification"><Bell size={18}/><i/></button><button className="btn btn-primary btn-small" onClick={onAdd}><Plus size={16}/> Create new</button></div></header>
+}
