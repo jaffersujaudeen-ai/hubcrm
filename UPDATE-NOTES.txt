@@ -1,0 +1,19 @@
+UN DIGITAL HUB CRM UPDATE
+
+Added:
+- Company Details section in the sidebar.
+- Company Details record form with all requested project, client, billing and payment fields.
+- Preloaded Thekkady Villas record using the supplied document details.
+- A4 document preview and browser Print / Save as PDF option.
+- Transparent-background UN Digital Hub owner signature image, added automatically to invoices and company documents.
+- Optional customer signature image upload and customer name, placed on the left. Owner signature appears on the right.
+- Invoice signature image and customer name are saved with the invoice record.
+
+How to use:
+1. Extract the ZIP.
+2. Open index.html in a modern browser, or run the project using your existing local web server.
+3. Open Company Details in the sidebar. Edit the preloaded Thekkady Villas record or add a new record.
+4. Use View / Print, then choose Save as PDF and A4 paper in the browser print dialog.
+5. For invoices, create or edit an invoice and upload the customer's signature image if available. The owner signature is automatic.
+
+Data is stored in this browser's local storage. Export a backup before replacing an existing live project folder.

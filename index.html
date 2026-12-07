@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#087F5B">
+  <meta name="description" content="UN Digital Hub Business Management CRM">
+  <title>UN Digital Hub | CRM</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-brand">
+        <div class="brand-logo" aria-label="UN Digital Hub logo">
+          <img src="assets/un-logo.png" alt="UN" onerror="this.parentElement.textContent='UN'">
+        </div>
+        <div class="brand-info">
+          <h2>UN DIGITAL HUB</h2>
+          <span>BUSINESS MANAGEMENT</span>
+        </div>
+        <button class="sidebar-close" id="sidebarClose" type="button" aria-label="Close sidebar">×</button>
+      </div>
+      <div class="sidebar-divider"></div>
+      <div class="sidebar-section">
+        <span class="sidebar-label">WORKSPACE</span>
+        <nav class="sidebar-nav" aria-label="Main navigation">
+          <button class="nav-item active" type="button" data-page="dashboard"><span class="nav-icon">▦</span><span>Dashboard</span></button>
+          <button class="nav-item" type="button" data-page="customers"><span class="nav-icon">♙</span><span>Customers</span></button>
+          <button class="nav-item" type="button" data-page="services"><span class="nav-icon">▤</span><span>Services</span></button>
+          <button class="nav-item" type="button" data-page="orders"><span class="nav-icon">▣</span><span>Orders</span></button>
+          <button class="nav-item" type="button" data-page="payments"><span class="nav-icon">₹</span><span>Payments</span></button>
+          <button class="nav-item" type="button" data-page="invoices"><span class="nav-icon">▧</span><span>Invoices</span></button>
+          <button class="nav-item" type="button" data-page="company"><span class="nav-icon">▤</span><span>Company Details</span></button>
+          <button class="nav-item" type="button" data-page="expenses"><span class="nav-icon">↗</span><span>Expenses</span></button>
+        </nav>
+      </div>
+      <div class="sidebar-section">
+        <span class="sidebar-label">ANALYTICS</span>
+        <nav class="sidebar-nav" aria-label="Analytics navigation">
+          <button class="nav-item" type="button" data-page="reports"><span class="nav-icon">▥</span><span>Reports</span></button>
+        </nav>
+      </div>
+      <div class="sidebar-bottom">
+        <button class="nav-item" type="button" data-page="settings"><span class="nav-icon">⚙</span><span>Settings</span></button>
+        <div class="sidebar-profile">
+          <div class="profile-avatar">UN</div>
+          <div class="profile-details"><strong id="sidebarBusinessName">UN Digital Hub</strong><span>Administrator</span></div>
+          <span class="profile-status"></span>
+        </div>
+      </div>
+    </aside>
+    <div class="main-layout">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="menu-button" id="menuBtn" type="button" aria-label="Open navigation">☰</button>
+          <div class="breadcrumb-area"><span class="breadcrumb-root">Workspace</span><span class="breadcrumb-separator">/</span><span id="pageCrumb">Dashboard</span></div>
+        </div>
+        <div class="topbar-right">
+          <div class="topbar-date" id="topbarDate"></div>
+          <button class="topbar-icon" id="topbarSettings" type="button" data-page="settings" aria-label="Settings" title="Settings">⚙</button>
+          <div class="topbar-user"><div class="profile-avatar small-avatar">UN</div><div class="topbar-user-info"><strong>Administrator</strong><span>UN Digital Hub</span></div></div>
+        </div>
+      </header>
+      <main class="main-content" id="app"><div class="initial-loading"><div class="loading-spinner"></div><p>Loading UN Digital Hub CRM...</p></div></main>
+      <footer class="app-footer"><span>© <span id="footerYear"></span> UN Digital Hub</span><span>Business Management System</span></footer>
+    </div>
+  </div>
+  <div id="modalRoot" class="modal-root" aria-live="polite"></div>
+  <div id="toastRoot" class="toast-root" aria-live="polite" aria-atomic="true"></div>
+  <input type="file" id="backupFile" accept=".json,application/json" hidden>
+  <script>
+    document.getElementById("footerYear").textContent = new Date().getFullYear();
+    document.getElementById("topbarDate").textContent = new Date().toLocaleDateString("en-IN", {weekday:"short",day:"2-digit",month:"short",year:"numeric"});
+    const sidebar = document.getElementById("sidebar");
+    const overlay = document.getElementById("sidebarOverlay");
+    function openSidebar(){sidebar.classList.add("sidebar-open");overlay.classList.add("overlay-visible");}
+    function closeSidebar(){sidebar.classList.remove("sidebar-open");overlay.classList.remove("overlay-visible");}
+    document.getElementById("menuBtn").addEventListener("click",openSidebar);
+    document.getElementById("sidebarClose").addEventListener("click",closeSidebar);
+    overlay.addEventListener("click",closeSidebar);
+    document.querySelectorAll(".sidebar .nav-item").forEach(button=>button.addEventListener("click",closeSidebar));
+  </script>
+</body>
+</html>
