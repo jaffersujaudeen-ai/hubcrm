@@ -6,7 +6,7 @@ tags:
 - git
 - hotspot
 created: 2026-11-13
-updated: 2026-11-13
+updated: 2026-12-07
 filenames:
 - styles.css
 links: []
@@ -14,7 +14,7 @@ kind: code
 status: proposed
 superseded_by: null
 deprecated_at: null
-review_after: 2026-11-13
+review_after: 2026-12-07
 source_chat_id: null
 created_at: 2026-11-13T10:18:50.115573400+00:00
 summary: null
